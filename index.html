@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetNest Shop</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Pacifico&display=swap" rel="stylesheet">
+
+  <!-- DaisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            outfit: ['Outfit', 'sans-serif'],
+            pacifico: ['Pacifico', 'cursive']
+          },
+
+          keyframes: {
+            fadeRight: {
+              '0%': {
+                opacity: '0',
+                transform: 'translateX(-80px)'
+              },
+              '100%': {
+                opacity: '1',
+                transform: 'translateX(0)'
+              }
+            },
+
+            floatImg: {
+              '0%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+              '100%': { transform: 'translateY(0px)' }
+            }
+          },
+
+          animation: {
+            fadeRight: 'fadeRight 1.5s ease forwards',
+            floatImg: 'floatImg 3s ease-in-out infinite'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-outfit bg-[#fffefb]">
+
+  <!-- Navbar -->
+  <nav class="bg-[#fff7ed] shadow-sm">
+    <div class="max-w-[1400px] mx-auto navbar px-5">
+
+      <!-- Left -->
+      <div class="navbar-start gap-3">
+        <img src="c1-assets/logo-header.png" class="w-10">
+
+        <h2 class="hidden lg:block text-2xl">
+          Pet<span class="text-orange-400 font-bold">Nest</span>
+        </h2>
+      </div>
+
+      <!-- Center -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal text-[17px] gap-3">
+          <li><a>Home</a></li>
+          <li><a>Accessories</a></li>
+          <li><a>Adoption</a></li>
+          <li><a>Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Right -->
+      <div class="navbar-end gap-2 hidden lg:flex">
+
+        <button class="btn btn-circle btn-ghost">
+          <i class="fa-solid fa-magnifying-glass text-lg"></i>
+        </button>
+
+        <button class="btn btn-circle btn-ghost">
+          <i class="fa-regular fa-heart text-lg"></i>
+        </button>
+
+        <button class="btn border-orange-300 bg-white hover:bg-orange-100">
+          Sign In
+        </button>
+
+        <button class="btn bg-orange-400 hover:bg-orange-500 text-white border-none">
+          Join Now
+        </button>
+
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="dropdown dropdown-end lg:hidden">
+        <div tabindex="0" role="button" class="btn btn-ghost">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </div>
+
+        <ul tabindex="0"
+          class="menu dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+
+          <li><a>Home</a></li>
+          <li><a>Accessories</a></li>
+          <li><a>Adoption</a></li>
+          <li><a>Support</a></li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="max-w-[1400px] mx-auto px-5 mt-12">
+
+    <div class="grid lg:grid-cols-2 items-center gap-10">
+
+      <!-- Text -->
+      <div class="space-y-6 animate-fadeRight">
+
+        <h1 class="text-4xl lg:text-6xl leading-tight font-bold">
+          Your Pets Deserve <br>
+          Endless Love & Care
+        </h1>
+
+        <p class="text-gray-600 text-lg">
+          Explore premium pet essentials, healthy treats,
+          playful toys and accessories specially made
+          for your lovable companions.
+        </p>
+
+        <button class="btn bg-orange-400 hover:bg-orange-500 text-white border-none px-8">
+          Explore Store
+        </button>
+
+      </div>
+
+      <!-- Image -->
+      <div class="flex justify-center">
+        <img src="c1-assets/cat-big.png"
+          class="w-full max-w-[550px] animate-floatImg">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Categories -->
+  <section class="max-w-[1400px] mx-auto px-5 py-20">
+
+    <div class="flex justify-between items-center mb-10">
+      <h2 class="text-4xl font-bold">Pet Categories</h2>
+
+      <button class="btn btn-outline btn-sm">
+        View All
+      </button>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-6 gap-5">
+
+      <!-- Item -->
+      <div class="bg-[#fff4dc] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/dog-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Dogs</h3>
+        <p class="text-gray-500">5 Products</p>
+
+      </div>
+
+      <div class="bg-[#eefbf3] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/cat-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Cats</h3>
+        <p class="text-gray-500">7 Products</p>
+
+      </div>
+
+      <div class="bg-[#eef5ff] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/bird-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Birds</h3>
+        <p class="text-gray-500">3 Products</p>
+
+      </div>
+
+      <div class="bg-[#fff0f5] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/fish-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Fish</h3>
+        <p class="text-gray-500">4 Products</p>
+
+      </div>
+
+      <div class="bg-[#f5f5f5] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/mouse-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Hamster</h3>
+        <p class="text-gray-500">2 Products</p>
+
+      </div>
+
+      <div class="bg-[#fff4dc] rounded-3xl p-6 text-center hover:scale-105 duration-300">
+
+        <div class="bg-white rounded-full w-28 h-28 mx-auto flex items-center justify-center">
+          <img src="c1-assets/rabbit-cartoon.png" class="w-16">
+        </div>
+
+        <h3 class="text-xl font-semibold mt-5">Rabbit</h3>
+        <p class="text-gray-500">6 Products</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Offer Banner -->
+  <section class="max-w-[1400px] mx-auto px-5 pb-20">
+
+    <div class="bg-gradient-to-r from-orange-200 to-pink-200 rounded-[40px] overflow-hidden">
+
+      <div class="grid lg:grid-cols-2 items-center">
+
+        <div class="p-10 lg:p-20 space-y-5">
+
+          <p class="text-orange-600 font-semibold">
+            LIMITED DEAL
+          </p>
+
+          <h2 class="text-4xl lg:text-5xl font-bold">
+            Stylish Hoodie <br>
+            For Your Dogs
+          </h2>
+
+          <p class="text-gray-700">
+            Comfortable, trendy and perfect for every season.
+          </p>
+
+          <button class="btn bg-black text-white hover:bg-gray-800 border-none">
+            Buy Now
+          </button>
+
+        </div>
+
+        <div class="flex justify-center">
+          <img src="c1-assets/cute-pet-mid.png"
+            class="w-[350px] lg:w-[450px]">
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Newsletter -->
+  <section class="max-w-[1200px] mx-auto px-5 pb-20">
+
+    <div class="bg-[#fff7ed] rounded-[35px] p-10 lg:p-16">
+
+      <div class="grid lg:grid-cols-2 items-center gap-10">
+
+        <div class="flex justify-center">
+          <img src="c1-assets/cute-dog-mid.png"
+            class="w-[300px]">
+        </div>
+
+        <div class="space-y-5">
+
+          <h2 class="text-4xl font-bold">
+            Join Our Pet Community
+          </h2>
+
+          <p class="text-gray-600">
+            Get pet care tips, special offers and latest product updates.
+          </p>
+
+          <input type="email"
+            placeholder="Enter your email"
+            class="input input-bordered w-full">
+
+          <button class="btn bg-orange-400 hover:bg-orange-500 text-white border-none">
+            Subscribe
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1f2937] text-white">
+
+    <div class="max-w-[1400px] mx-auto px-5 py-16">
+
+      <div class="grid lg:grid-cols-3 gap-10">
+
+        <!-- Brand -->
+        <div>
+
+          <div class="flex items-center gap-3 mb-5">
+            <img src="c1-assets/logo-footer.png" class="w-10">
+
+            <h2 class="text-3xl font-pacifico">
+              PetNest
+            </h2>
+          </div>
+
+          <p class="text-gray-300">
+            Everything your pets need in one place.
+            Trusted by thousands of happy pet lovers.
+          </p>
+
+        </div>
+
+        <!-- Links -->
+        <div class="space-y-3">
+
+          <h3 class="text-2xl font-semibold mb-5">
+            Quick Links
+          </h3>
+
+          <p><a class="hover:text-orange-300">Home</a></p>
+          <p><a class="hover:text-orange-300">Shop</a></p>
+          <p><a class="hover:text-orange-300">Contact</a></p>
+          <p><a class="hover:text-orange-300">About</a></p>
+
+        </div>
+
+        <!-- Social -->
+        <div>
+
+          <h3 class="text-2xl font-semibold mb-5">
+            Follow Us
+          </h3>
+
+          <div class="flex gap-5 text-2xl">
+
+            <a class="hover:text-orange-300">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a class="hover:text-orange-300">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a class="hover:text-orange-300">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a class="hover:text-orange-300">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
